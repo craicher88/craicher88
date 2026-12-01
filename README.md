@@ -11,15 +11,16 @@ My academic experience includes full-stack application development, object-orien
 
 ### [SunDevilConnect — Full-Stack College Club & Event Management System](https://github.com/craicher88/SunDevilConnect-FullStack)
 
-Independently designed and developed a three-tier web application supporting students, club officers, and administrators. Completed the full software development lifecycle, including requirements analysis, UML modeling, architecture, design patterns, implementation, integration, and testing.
+Independently designed and developed a three-tier web application supporting students, club officers, and administrators. Completed the full software development lifecycle, including requirements analysis, UML modeling, architecture, software design, implementation, integration, testing, and technical documentation.
 
-- Role-specific React interfaces and dashboards
-- Java Spring Boot backend and REST APIs
-- MySQL relational database
-- Event registration, membership management, notifications, and administrative workflows
-- Factory, Observer, and Strategy design patterns
+- Developed 72 backend Java source files, seven REST controllers, and more than 100 HTTP request mappings
+- Implemented a layered Spring Boot architecture using controllers, services, repositories, and dependency injection
+- Designed and integrated a 15-table MySQL relational database
+- Developed role-specific React interfaces, dashboards, and application workflows
+- Implemented event registration, membership management, notifications, and administrative functionality
+- Applied Factory, Strategy, and Observer design concepts, including five interchangeable event sorting strategies
 
-**Technologies:** Java, Spring Boot, React, JavaScript, HTML, CSS, MySQL, SQL, JDBC, REST APIs
+**Technologies:** Java, Spring Boot, React, React Router, JavaScript, HTML, CSS, MySQL, SQL, JDBC/JdbcTemplate, REST APIs, Maven
 
 ### [DeVILSona — VR Customer Archetype Learning Platform](https://github.com/craicher88/DeVILSona-VR-Capstone)
 
@@ -38,14 +39,15 @@ My individual contributions included:
 
 ### [Bookmarked — Full-Stack Book Tracking Application](https://github.com/craicher88/Bookmarked-FullStack-Database-App)
 
-Full-stack web application for personal book collection and reading management, developed across the frontend, backend, and database layers.
+Independently developed a full-stack web application for personal book collection and reading management, with an emphasis on relational database design, database automation, and data integrity.
 
-- React interface supporting CRUD operations, search, sorting, and reading-status management
-- Python/Flask backend integrated with SQLite
-- SQL triggers that automatically maintain read and unread counters
-- Input validation and transaction handling with commit/rollback behavior
+- Developed a React interface using hooks, state management, controlled forms, search, and sorting
+- Implemented Python/Flask REST API operations integrated with SQLite
+- Developed three row-level SQL triggers to automatically maintain read and unread counters
+- Implemented input validation, parameterized SQL, and transaction handling with commit/rollback behavior
+- Developed eight standalone SQL test scenarios demonstrating CRUD operations, aggregation, window functions, and conditional ordering
 
-**Technologies:** Python, Flask, React, JavaScript, HTML, CSS, SQLite, SQL
+**Technologies:** Python, Flask, React, JavaScript, HTML, CSS, SQLite, SQL, REST APIs
 
 ## Technical Skills
 
@@ -53,13 +55,16 @@ Full-stack web application for personal book collection and reading management, 
 Java, C++, C, Python, JavaScript, SQL, C#, R
 
 **Application and Web Development:**  
-React, Spring Boot, Flask, REST APIs, HTML, CSS, MySQL, SQLite, H2, JDBC, JavaFX, ASP.NET Web Forms, SOAP, WSDL, XML, JSON
+React, React Router, React Hooks, Spring Boot, Flask, REST APIs, Fetch API, HTML, CSS, JDBC/JdbcTemplate, JavaFX, ASP.NET Web Forms, SOAP, WSDL, XML, JSON
+
+**Database Development:**  
+SQL, MySQL, SQLite, H2, Relational Database Design, CRUD Operations, Database Triggers, Transaction Management, ACID Principles, SQL Joins, SQL Aggregation, SQL Window Functions, Parameterized SQL, Data Integrity
 
 **Software Engineering:**  
 Object-Oriented Programming and Design, Data Structures and Algorithms, Requirements Analysis, Software Development Lifecycle, Design Patterns, Software Testing, Automated Unit Testing, JUnit, Debugging, Code Review, System Integration, Agile/Scrum, UML, Technical Documentation
 
 **Development and Collaboration Tools:**  
-Git, GitHub, Visual Studio Code, Visual Studio, Eclipse, Jira, Taiga, Figma, Jupyter Notebook, RStudio, Xcode, MkDocs
+Git, GitHub, Maven, npm, Visual Studio Code, Visual Studio, Eclipse, Jira, Taiga, Figma, Jupyter Notebook, RStudio, Xcode, MkDocs
 
 **Game, VR, and 3D Development:**  
 Unreal Engine 5, Blueprints, MetaHuman, Meta Quest, Oculus Lip Sync, Autodesk Maya
