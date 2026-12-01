@@ -1,116 +1,88 @@
+
 # Hi, I'm Cristina Hooe 👋
 
-I recently graduated **Summa Cum Laude from Arizona State University** with a **B.S. in Computer Science and a 4.0 GPA**. I am also a member of **IEEE–Eta Kappa Nu** and previously earned a **B.F.A. in Film and Animation** from Rochester Institute of Technology.
+I graduated **Summa Cum Laude from Arizona State University in May 2026** with a **B.S. in Computer Science and a 4.0 GPA**. I also hold a **B.F.A. in Film and Animation** from Rochester Institute of Technology and am a member of **IEEE–Eta Kappa Nu (HKN)**.
 
-My background combines software engineering with visual design, storytelling, and user-centered problem-solving. Throughout my computer science degree, I explored full-stack development, distributed software systems, databases, artificial intelligence, machine learning, human-computer interaction, virtual reality, and game development.
+Before returning to college, I spent more than seven years at Intuit investigating complex software and financial database issues, identifying software defects, conducting customer experience experiments, improving technical processes, and collaborating across teams.
 
-I also bring more than seven years of professional experience at Intuit, where I supported complex software systems, investigated financial data and software issues, improved technical support processes, and contributed to cross-functional experiments.
+My academic experience includes full-stack application development, object-oriented software design, relational database development, automated unit testing, debugging, system integration, and interactive software development.
 
-## Career Interests
+## Featured Projects
 
-I am currently seeking internship and full-time opportunities in areas such as:
+### [SunDevilConnect — Full-Stack College Club & Event Management System](https://github.com/craicher88/SunDevilConnect-FullStack)
 
-- Software Development
-- Software Engineering
-- Full-Stack Development
-- Front-End or Back-End Engineering
-- Game Development
-- Tools and Engine Development
-- Technical Direction
-- Production and Creative Technology
-- Data Analysis
+Independently designed and developed a three-tier web application supporting students, club officers, and administrators. Completed the full software development lifecycle, including requirements analysis, UML modeling, architecture, design patterns, implementation, integration, and testing.
 
-I am especially interested in roles that combine technical problem-solving with creativity, including opportunities in video games, animation, immersive technology, and broader software engineering.
+- Role-specific React interfaces and dashboards
+- Java Spring Boot backend and REST APIs
+- MySQL relational database
+- Event registration, membership management, notifications, and administrative workflows
+- Factory, Observer, and Strategy design patterns
 
-I am open to remote, hybrid, and on-site opportunities across the United States, including roles that may require relocation. My priority is finding the right position where I can contribute, continue growing, and combine technical problem-solving with creativity.
+**Technologies:** Java, Spring Boot, React, JavaScript, HTML, CSS, MySQL, SQL, JDBC, REST APIs
+
+### [DeVILSona — VR Customer Archetype Learning Platform](https://github.com/craicher88/DeVILSona-VR-Capstone)
+
+Two-semester collaborative Computer Science capstone developing an immersive VR learning platform for Arizona State University using Unreal Engine 5 and Meta Quest.
+
+My individual contributions included:
+
+- End-to-end development of the Driving to a Job Interview scenario, including interactive mechanics, objective progression, UI/HUD systems, and environment development
+- Initial Figma prototype and research and design of eight potential scenarios
+- MetaHuman character integration and Oculus Lip Sync
+- Extensions to teammate-developed C++ AI and audio systems for scripted dialogue and persona voice switching
+- Resolution of an audio feedback issue by gating microphone input during AI audio playback
+- Integrated testing, technical documentation, and deployment
+
+**Technologies:** C++, Unreal Engine 5, Blueprints, MetaHuman, Meta Quest, Oculus Lip Sync, Figma, Autodesk Maya, Git, GitHub, MkDocs
+
+### [Bookmarked — Full-Stack Book Tracking Application](https://github.com/craicher88/Bookmarked-FullStack-Database-App)
+
+Full-stack web application for personal book collection and reading management, developed across the frontend, backend, and database layers.
+
+- React interface supporting CRUD operations, search, sorting, and reading-status management
+- Python/Flask backend integrated with SQLite
+- SQL triggers that automatically maintain read and unread counters
+- Input validation and transaction handling with commit/rollback behavior
+
+**Technologies:** Python, Flask, React, JavaScript, HTML, CSS, SQLite, SQL
 
 ## Technical Skills
 
 **Programming Languages:**  
-C, C++, Java, Python, R, C#, SQL, JavaScript
+Java, C++, C, Python, JavaScript, SQL, C#, R
 
-**Visual Scripting:**  
-Unreal Engine Blueprints
+**Application and Web Development:**  
+React, Spring Boot, Flask, REST APIs, HTML, CSS, MySQL, SQLite, H2, JDBC, JavaFX, ASP.NET Web Forms, SOAP, WSDL, XML, JSON
 
-**Frameworks and Libraries:**  
-React, Spring Boot, pandas, scikit-learn, NumPy, Matplotlib, ggplot2, dplyr, Shiny
-
-**Databases and Data Formats:**  
-MySQL, SQLite, XML, JSON
-
-**Design, Game, and 3D Tools:**  
-Figma, Unreal Engine 5, Autodesk Maya, Adobe After Effects, Final Cut Pro
+**Software Engineering:**  
+Object-Oriented Programming and Design, Data Structures and Algorithms, Requirements Analysis, Software Development Lifecycle, Design Patterns, Software Testing, Automated Unit Testing, JUnit, Debugging, Code Review, System Integration, Agile/Scrum, UML, Technical Documentation
 
 **Development and Collaboration Tools:**  
-Git, GitHub, Jira, Taiga, Jupyter Notebook, RStudio, Eclipse, Visual Studio Code, Visual Studio, Xcode
+Git, GitHub, Visual Studio Code, Visual Studio, Eclipse, Jira, Taiga, Figma, Jupyter Notebook, RStudio, Xcode, MkDocs
+
+**Game, VR, and 3D Development:**  
+Unreal Engine 5, Blueprints, MetaHuman, Meta Quest, Oculus Lip Sync, Autodesk Maya
+
+**Data and Analysis:**  
+pandas, scikit-learn, NumPy, Matplotlib, ggplot2, dplyr, Shiny
 
 **Operating Systems:**  
 Windows, macOS, Linux/Unix
 
-## Projects
+## Career Interests
 
-### [DeVILSona — VR Customer Archetype Learning Platform](https://github.com/craicher88/DeVILSona-VR-Capstone)
+I am seeking early-career opportunities in software engineering, including full-stack, frontend, backend, application, and general software development.
 
-An immersive VR learning platform developed in Unreal Engine 5 for Meta Quest to help engineering students interact with an AI-driven customer archetype and experience realistic scenarios based on that customer's daily-life challenges.
+My Film and Animation background also drives my interest in game development, engineering tools, simulation, immersive technology, animation technology, and creative software development.
 
-My contributions included:
+I am open to full-time and eligible internship opportunities, including remote, hybrid, and onsite positions throughout the United States, and am willing to relocate for the right opportunity.
 
-- Created the original Figma prototype used to guide experience flow and interface structure
-- Researched Military Veteran Mike’s needs and designed eight scenario concepts
-- Rebuilt Mike as a custom MetaHuman and integrated a prosthetic arm
-- Implemented Oculus Lip Sync and facial/body response behavior for spoken dialogue
-- Designed and developed the complete **Driving to a Job Interview** scenario, including environment design, vehicle interactions, Blueprint gameplay logic, objective flow, HUD systems, lighting, audio, Niagara effects, and final integration
-- Modified existing systems to support scripted spoken dialogue and persona voice switching
-- Helped achieve a working Meta Quest APK that retained MetaHuman and lip-sync functionality
+## About This Portfolio
 
-**Technologies:** Unreal Engine 5, Blueprints, MetaHuman, Meta Quest, Oculus Lip Sync, Figma, Maya
+My public academic project repositories are technical portfolio case studies documenting selected application features, architecture, design decisions, screenshots, and individual contributions.
 
----
-
-### [SunDevilConnect — Full-Stack College Club & Event Management System](https://github.com/craicher88/SunDevilConnect-FullStack)
-
-A full-stack web application designed and developed from requirements and system modeling through frontend, backend, database integration, and final presentation.
-
-The application supports role-based workflows for students, club officers, and administrators, including club and event discovery, event registration, membership requests, notifications, club management, administrative approvals, and flagged-content review.
-
-Project highlights include:
-
-- Designed a three-tier client-server architecture with a React frontend, Java Spring Boot backend, and MySQL database
-- Developed role-specific student, officer, and administrator dashboards
-- Implemented REST-based communication between frontend and backend systems
-- Designed relational database structures for users, clubs, events, memberships, notifications, and administrative requests
-- Applied Factory, Observer, and Strategy design patterns
-- Built a modular backend organized around controllers, management/service layers, repositories/DAOs, and data models
-- Designed the user interface and application workflows from scratch
-
-**Technologies:** Java, Spring Boot, React, JavaScript, MySQL, SQL, JDBC/JdbcTemplate, REST APIs, Git
-
----
-
-### [Bookmarked — Full-Stack Book Tracking Application](https://github.com/craicher88/Bookmarked-FullStack-Database-App)
-
-A full-stack book tracking application developed as an Arizona State University CSE 412 Database Management final project.
-
-The application allows users to manage a personal book library, track reading and pre-order status, update book information, and view database-driven summary counts.
-
-Project highlights include:
-
-- Built a React frontend, Flask backend, and SQLite relational database
-- Implemented full CRUD workflows for adding, viewing, updating, and deleting books
-- Added search and sorting functionality for the book library
-- Designed database structures for book attributes, reading status, series information, and summary counters
-- Implemented row-level database triggers for `INSERT`, `UPDATE`, and `DELETE` operations to automatically maintain read and unread totals
-- Applied input validation, transactions, commits, and rollback behavior to support data integrity
-- Integrated frontend actions with backend database operations and automatic UI updates
-
-**Technologies:** React, JavaScript, Python, Flask, SQLite, SQL, HTML, CSS
-
-
-## Additional Background
-
-Before completing my computer science degree, I earned a B.F.A. in Film and Animation. That background continues to shape my interest in interactive experiences, game development, animation technology, visual design, and tools that support creative production.
-
-Some of my academic source repositories remain private because they contain course materials or work governed by university policies. Public portfolio repositories below document selected projects, responsibilities, technologies, and outcomes without publishing restricted source code.
+Original academic source code remains private to respect university coursework restrictions and collaborative project ownership.
 
 ## Connect With Me
 
