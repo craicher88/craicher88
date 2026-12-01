@@ -15,6 +15,71 @@ distributed software development, object-oriented software design,
 relational database development, automated unit and integration testing,
 debugging, system integration, and interactive software development.
 
+## Career Interests
+
+I am seeking early-career opportunities in software engineering,
+including full-stack, frontend, backend, application, and general
+software development.
+
+My Film and Animation background also drives my interest in game
+development, engineering tools, simulation, immersive technology,
+animation technology, and creative software development.
+
+I am open to full-time and eligible internship opportunities,
+including remote, hybrid, and onsite positions throughout the
+United States, and am willing to relocate for the right opportunity.
+
+## Technical Skills
+
+**Programming Languages:**  
+Java, C++, C, Python, JavaScript, SQL, C#, R
+
+**Application and Web Development:**  
+React, React Router, React Hooks, Spring Boot, Spring Dependency
+Injection, Flask, REST APIs, Fetch API, HTML, CSS, JavaFX,
+.NET Framework, ASP.NET Web Forms, ASP.NET Web API, WCF,
+SOAP, WSDL, HTTP, XML, JSON
+
+**Database and Data Management:**  
+MySQL, SQLite, H2, JDBC/JdbcTemplate, Relational Database Design,
+CRUD Operations, Database Triggers, Transaction Management,
+ACID Principles, SQL Joins, SQL Aggregation, SQL Window Functions,
+Parameterized SQL, Data Integrity, XML Data Management
+
+**Software Engineering:**  
+Object-Oriented Programming and Design, Data Structures and
+Algorithms, Requirements Analysis, Software Development Lifecycle,
+Design Patterns, Layered Architecture, Client-Server Architecture,
+Service-Oriented Architecture, Distributed Software Development,
+Reusable Software Components, Code Review, System Integration,
+Agile/Scrum, UML, JavaDoc, Technical Documentation
+
+**Software Testing and Quality Assurance:**  
+JUnit 5, Automated Unit Testing, Database Integration Testing,
+Functional Testing, Component Testing, Custom Test Automation,
+Positive and Negative Testing, Robustness Testing, Test Assertions,
+Test Fixtures, Input Validation, Debugging, Defect Identification,
+Troubleshooting
+
+**Application Security Concepts:**  
+Password Hashing, SHA-256, Cryptographic Salt Generation,
+Credential Verification, Account Management
+
+**Development and Collaboration Tools:**  
+Git, GitHub, Maven, npm, Visual Studio Code, Visual Studio,
+Eclipse, Jira, Taiga, Figma, Jupyter Notebook, RStudio, Xcode,
+MkDocs
+
+**Game, VR, and 3D Development:**  
+Unreal Engine 5, Blueprints, MetaHuman, Meta Quest,
+Oculus Lip Sync, Autodesk Maya
+
+**Data and Analysis:**  
+pandas, scikit-learn, NumPy, Matplotlib, ggplot2, dplyr, Shiny
+
+**Operating Systems:**  
+Windows, macOS, Linux/Unix
+
 ## Featured Projects
 
 ### [SunDevilConnect — Full-Stack College Club & Event Management System](https://github.com/craicher88/SunDevilConnect-FullStack)
@@ -137,71 +202,6 @@ database design, database automation, and data integrity.
 
 **Technologies:** Python, Flask, React, JavaScript, HTML, CSS,
 SQLite, SQL, REST APIs
-
-## Technical Skills
-
-**Programming Languages:**  
-Java, C++, C, Python, JavaScript, SQL, C#, R
-
-**Application and Web Development:**  
-React, React Router, React Hooks, Spring Boot, Spring Dependency
-Injection, Flask, REST APIs, Fetch API, HTML, CSS, JavaFX,
-.NET Framework, ASP.NET Web Forms, ASP.NET Web API, WCF,
-SOAP, WSDL, HTTP, XML, JSON
-
-**Database and Data Management:**  
-MySQL, SQLite, H2, JDBC/JdbcTemplate, Relational Database Design,
-CRUD Operations, Database Triggers, Transaction Management,
-ACID Principles, SQL Joins, SQL Aggregation, SQL Window Functions,
-Parameterized SQL, Data Integrity, XML Data Management
-
-**Software Engineering:**  
-Object-Oriented Programming and Design, Data Structures and
-Algorithms, Requirements Analysis, Software Development Lifecycle,
-Design Patterns, Layered Architecture, Client-Server Architecture,
-Service-Oriented Architecture, Distributed Software Development,
-Reusable Software Components, Code Review, System Integration,
-Agile/Scrum, UML, JavaDoc, Technical Documentation
-
-**Software Testing and Quality Assurance:**  
-JUnit 5, Automated Unit Testing, Database Integration Testing,
-Functional Testing, Component Testing, Custom Test Automation,
-Positive and Negative Testing, Robustness Testing, Test Assertions,
-Test Fixtures, Input Validation, Debugging, Defect Identification,
-Troubleshooting
-
-**Application Security Concepts:**  
-Password Hashing, SHA-256, Cryptographic Salt Generation,
-Credential Verification, Account Management
-
-**Development and Collaboration Tools:**  
-Git, GitHub, Maven, npm, Visual Studio Code, Visual Studio,
-Eclipse, Jira, Taiga, Figma, Jupyter Notebook, RStudio, Xcode,
-MkDocs
-
-**Game, VR, and 3D Development:**  
-Unreal Engine 5, Blueprints, MetaHuman, Meta Quest,
-Oculus Lip Sync, Autodesk Maya
-
-**Data and Analysis:**  
-pandas, scikit-learn, NumPy, Matplotlib, ggplot2, dplyr, Shiny
-
-**Operating Systems:**  
-Windows, macOS, Linux/Unix
-
-## Career Interests
-
-I am seeking early-career opportunities in software engineering,
-including full-stack, frontend, backend, application, and general
-software development.
-
-My Film and Animation background also drives my interest in game
-development, engineering tools, simulation, immersive technology,
-animation technology, and creative software development.
-
-I am open to full-time and eligible internship opportunities,
-including remote, hybrid, and onsite positions throughout the
-United States, and am willing to relocate for the right opportunity.
 
 ## About This Portfolio
 
